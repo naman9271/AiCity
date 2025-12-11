@@ -1,0 +1,228 @@
+{
+  "project_name": "AI City — Multi-Character Private AI Platform",
+  "goal": "Generate a futuristic, mesmerizing, next-level UI system with a hologram-based aesthetic, cyber-city branding, deep character personalities, and modern utility tools (RAG, PDF, coding, emotional bots). The UI must look premium, fluid, animated, and iconic.",
+  
+  "brand_concept": {
+    "theme": "Futuristic AI metropolis",
+    "core_metaphor": "Every AI character is a building or entity inside a glowing city.",
+    "visual_style": "Neon holograms, soft reflections, glassmorphism, elegant gradients, low-noise cyberpunk.",
+    "tone": "Warm, intellectual, trustworthy, powerful."
+  },
+
+  "design_tokens": {
+    "colors": {
+      "primary": "#0F4C4C",
+      "accent": "#FFB86B",
+      "background": "#FBFCFD",
+      "surface": "#FFFFFF",
+      "muted": "#6C7783",
+      "danger": "#E02424",
+      "success": "#16A34A",
+      "glass_white": "rgba(255,255,255,0.4)",
+      "glass_dark": "rgba(0,0,0,0.2)",
+      "neon_blue": "#4F9DFF",
+      "neon_purple": "#A66BFF",
+      "neon_pink": "#FF68D1"
+    },
+    "radii": {
+      "xs": "6px",
+      "sm": "10px",
+      "md": "14px",
+      "lg": "20px",
+      "xl": "32px",
+      "full": "999px"
+    },
+    "shadows": {
+      "soft": "0px 8px 24px rgba(0,0,0,0.05)",
+      "medium": "0px 12px 36px rgba(0,0,0,0.1)",
+      "glow": "0px 0px 12px rgba(79,157,255,0.6)"
+    },
+    "typography": {
+      "font_family": "Inter, SF Pro, or similar modern sans-serif",
+      "sizes": {
+        "h1": "48px",
+        "h2": "32px",
+        "h3": "24px",
+        "body": "16px",
+        "small": "13px"
+      },
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      }
+    }
+  },
+
+  "pages": [
+    {
+      "name": "Landing Page",
+      "sections": [
+        {
+          "section": "Hero",
+          "layout": "Wide full-screen hero with floating hologram city and character avatars orbiting.",
+          "content": {
+            "headline": "Talk to Any Expert — Privately.",
+            "subhead": "A city of AI characters: lawyers, companions, tutors, engineers, analysts.",
+            "primary_cta": "Get Early Access",
+            "secondary_cta": "See Pricing"
+          },
+          "visuals": {
+            "type": "3D hologram city",
+            "animations": [
+              "floating buildings",
+              "character avatars pulsing with neon edges",
+              "light scan across the hero section"
+            ]
+          }
+        },
+        {
+          "section": "Character Scroll Showcase",
+          "interaction": "horizontal hologram cards that tilt with mouse movement",
+          "card_spec": {
+            "effects": ["glassmorphism", "depth shadows", "neon borders"],
+            "hover": "tilt + glow expansion"
+          }
+        },
+        {
+          "section": "Features",
+          "style": "3-column glowing tiles",
+          "features": [
+            "Specialized Experts",
+            "Private by Design",
+            "Upload PDFs & Analyze",
+            "Math, Code, Law, Fitness, Companion Bots",
+            "Zero Training on Your Data"
+          ]
+        },
+        {
+          "section": "How It Works",
+          "visuals": "three-step animated line diagram",
+          "steps": ["Choose a character", "Upload or chat", "Get sourced answers"]
+        }
+      ]
+    },
+
+    {
+      "name": "Dashboard",
+      "layout": "3-panel layout with left rail characters, center chat, right tools",
+      "visual_style": "glass panels, neon accents, soft ambient pulses",
+      "components": [
+        {
+          "component": "CharacterRail",
+          "style": "vertical glowing orbs or city-buildings list",
+          "interaction": "drag-to-reorder, hover expansion, neon glow"
+        },
+        {
+          "component": "ChatWindow",
+          "message_style": {
+            "incoming": "hologram bubble with streaming effect",
+            "outgoing": "minimal white bubble with gentle slide animation",
+            "animations": ["gravity slide", "momentum fade", "typing pulsing cursor"]
+          }
+        },
+        {
+          "component": "ToolsPanel",
+          "tools": [
+            "RAG sources",
+            "Uploaded docs",
+            "Memory map",
+            "Character settings"
+          ],
+          "style": "glass card with glowing border"
+        }
+      ]
+    },
+
+    {
+      "name": "Chat Experience",
+      "interactions": [
+        "streaming text animates like liquid ink",
+        "citations appear as floating badges",
+        "long responses unfold like a scroll",
+        "AI avatar pulses while thinking"
+      ],
+      "composer": {
+        "expanding_input": true,
+        "icons": ["upload", "voice", "camera"],
+        "suggestions": "chips appearing above input"
+      }
+    },
+
+    {
+      "name": "AI City Map View",
+      "description": "Interactive 3D-ish map where each AI character is a glowing tower or district.",
+      "interactions": [
+        "zoom in/out",
+        "hover glow waves",
+        "click → dive into character context"
+      ],
+      "purpose": "signature branding moment"
+    },
+
+    {
+      "name": "Galaxy Character Mode",
+      "description": "Characters orbit in a cosmic layout.",
+      "interactions": [
+        "scroll = zoom universe",
+        "drag = rotate orbit",
+        "tap = open character"
+      ],
+      "aesthetic": "stars, neon rings, hologram planets"
+    },
+
+    {
+      "name": "PDF Analyzer",
+      "components": [
+        "3-panel file viewer",
+        "highlighted extracted text",
+        "bubble-based insights",
+        "clickable citations"
+      ],
+      "animations": [
+        "highlight shimmer",
+        "insight bubbles popping in"
+      ]
+    },
+
+    {
+      "name": "Companion Mode",
+      "style": "full-screen vignette, soft gradient breathing background",
+      "avatar": "floating AI character with emotional microexpressions",
+      "interaction": "AI reacts to typing tone with color shifts"
+    },
+
+    {
+      "name": "Custom Character Builder",
+      "sections": [
+        "Upload avatar",
+        "Choose personality sliders",
+        "Set traits (draggable chips)",
+        "Select abilities/tools",
+        "Preview chat sample"
+      ],
+      "aesthetic": "like creating an RPG hero with neon UI components"
+    }
+  ],
+
+  "core_components": [
+    "HologramCharacterCard",
+    "StreamingMessageBubble",
+    "AIThinkingAvatar",
+    "PDFInsightBubble",
+    "CityMapNode",
+    "GalaxyOrbitNode",
+    "MemoryNeuronMap",
+    "CommandPalette",
+    "FloatingActionButton"
+  ],
+
+  "animation_principles": {
+    "timing": "150–280ms",
+    "curves": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "style": "subtle inertia, microphysics, depth illusions"
+  },
+
+  "brand_impact": "This UI must feel alive, fluid, intelligent, and emotionally engaging — a world users explore, not just an app they click."
+}
